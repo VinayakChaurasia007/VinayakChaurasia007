@@ -16,6 +16,5 @@
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
-[![](https://komarev.com/ghpvc/?username=VinayakChaurasia007&icon=6&color=13)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=VinayakChaurasia007&color=00ff99)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
